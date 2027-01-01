@@ -1,0 +1,596 @@
+{
+  "tile_size": 16,
+  "floors": [
+    {
+      "index": 0,
+      "name": "kitchen_0",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "index": 1,
+      "name": "kitchen_1",
+      "x": 16,
+      "y": 0
+    },
+    {
+      "index": 2,
+      "name": "kitchen_2",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "index": 3,
+      "name": "carpet_0",
+      "x": 48,
+      "y": 0
+    },
+    {
+      "index": 4,
+      "name": "carpet_1",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "index": 5,
+      "name": "carpet_2",
+      "x": 80,
+      "y": 0
+    },
+    {
+      "index": 6,
+      "name": "wood_0",
+      "x": 0,
+      "y": 16
+    },
+    {
+      "index": 7,
+      "name": "wood_1",
+      "x": 16,
+      "y": 16
+    },
+    {
+      "index": 8,
+      "name": "wood_2",
+      "x": 32,
+      "y": 16
+    },
+    {
+      "index": 9,
+      "name": "bath_0",
+      "x": 48,
+      "y": 16
+    },
+    {
+      "index": 10,
+      "name": "bath_1",
+      "x": 64,
+      "y": 16
+    },
+    {
+      "index": 11,
+      "name": "bath_2",
+      "x": 80,
+      "y": 16
+    }
+  ],
+  "walls": [
+    {
+      "index": 0,
+      "mask": 0,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "index": 1,
+      "mask": 1,
+      "x": 16,
+      "y": 0
+    },
+    {
+      "index": 2,
+      "mask": 2,
+      "x": 32,
+      "y": 0
+    },
+    {
+      "index": 3,
+      "mask": 3,
+      "x": 48,
+      "y": 0
+    },
+    {
+      "index": 4,
+      "mask": 4,
+      "x": 64,
+      "y": 0
+    },
+    {
+      "index": 5,
+      "mask": 5,
+      "x": 80,
+      "y": 0
+    },
+    {
+      "index": 6,
+      "mask": 6,
+      "x": 96,
+      "y": 0
+    },
+    {
+      "index": 7,
+      "mask": 7,
+      "x": 112,
+      "y": 0
+    },
+    {
+      "index": 8,
+      "mask": 8,
+      "x": 128,
+      "y": 0
+    },
+    {
+      "index": 9,
+      "mask": 9,
+      "x": 144,
+      "y": 0
+    },
+    {
+      "index": 10,
+      "mask": 10,
+      "x": 160,
+      "y": 0
+    },
+    {
+      "index": 11,
+      "mask": 11,
+      "x": 176,
+      "y": 0
+    },
+    {
+      "index": 12,
+      "mask": 12,
+      "x": 0,
+      "y": 16
+    },
+    {
+      "index": 13,
+      "mask": 13,
+      "x": 16,
+      "y": 16
+    },
+    {
+      "index": 14,
+      "mask": 14,
+      "x": 32,
+      "y": 16
+    },
+    {
+      "index": 15,
+      "mask": 15,
+      "x": 48,
+      "y": 16
+    },
+    {
+      "index": 16,
+      "mask": 19,
+      "x": 64,
+      "y": 16
+    },
+    {
+      "index": 17,
+      "mask": 23,
+      "x": 80,
+      "y": 16
+    },
+    {
+      "index": 18,
+      "mask": 27,
+      "x": 96,
+      "y": 16
+    },
+    {
+      "index": 19,
+      "mask": 31,
+      "x": 112,
+      "y": 16
+    },
+    {
+      "index": 20,
+      "mask": 38,
+      "x": 128,
+      "y": 16
+    },
+    {
+      "index": 21,
+      "mask": 39,
+      "x": 144,
+      "y": 16
+    },
+    {
+      "index": 22,
+      "mask": 46,
+      "x": 160,
+      "y": 16
+    },
+    {
+      "index": 23,
+      "mask": 47,
+      "x": 176,
+      "y": 16
+    },
+    {
+      "index": 24,
+      "mask": 55,
+      "x": 0,
+      "y": 32
+    },
+    {
+      "index": 25,
+      "mask": 63,
+      "x": 16,
+      "y": 32
+    },
+    {
+      "index": 26,
+      "mask": 76,
+      "x": 32,
+      "y": 32
+    },
+    {
+      "index": 27,
+      "mask": 77,
+      "x": 48,
+      "y": 32
+    },
+    {
+      "index": 28,
+      "mask": 78,
+      "x": 64,
+      "y": 32
+    },
+    {
+      "index": 29,
+      "mask": 79,
+      "x": 80,
+      "y": 32
+    },
+    {
+      "index": 30,
+      "mask": 95,
+      "x": 96,
+      "y": 32
+    },
+    {
+      "index": 31,
+      "mask": 110,
+      "x": 112,
+      "y": 32
+    },
+    {
+      "index": 32,
+      "mask": 111,
+      "x": 128,
+      "y": 32
+    },
+    {
+      "index": 33,
+      "mask": 127,
+      "x": 144,
+      "y": 32
+    },
+    {
+      "index": 34,
+      "mask": 137,
+      "x": 160,
+      "y": 32
+    },
+    {
+      "index": 35,
+      "mask": 139,
+      "x": 176,
+      "y": 32
+    },
+    {
+      "index": 36,
+      "mask": 141,
+      "x": 0,
+      "y": 48
+    },
+    {
+      "index": 37,
+      "mask": 143,
+      "x": 16,
+      "y": 48
+    },
+    {
+      "index": 38,
+      "mask": 155,
+      "x": 32,
+      "y": 48
+    },
+    {
+      "index": 39,
+      "mask": 159,
+      "x": 48,
+      "y": 48
+    },
+    {
+      "index": 40,
+      "mask": 175,
+      "x": 64,
+      "y": 48
+    },
+    {
+      "index": 41,
+      "mask": 191,
+      "x": 80,
+      "y": 48
+    },
+    {
+      "index": 42,
+      "mask": 205,
+      "x": 96,
+      "y": 48
+    },
+    {
+      "index": 43,
+      "mask": 207,
+      "x": 112,
+      "y": 48
+    },
+    {
+      "index": 44,
+      "mask": 223,
+      "x": 128,
+      "y": 48
+    },
+    {
+      "index": 45,
+      "mask": 239,
+      "x": 144,
+      "y": 48
+    },
+    {
+      "index": 46,
+      "mask": 255,
+      "x": 160,
+      "y": 48
+    }
+  ],
+  "props_atlas": [
+    {
+      "name": "door_frame_h",
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "door_frame_v",
+      "x": 17,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "door_closed",
+      "x": 34,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "door_open",
+      "x": 51,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "door_kicked",
+      "x": 68,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "door_broken",
+      "x": 85,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "dresser",
+      "x": 102,
+      "y": 0,
+      "w": 32,
+      "h": 16
+    },
+    {
+      "name": "drawer",
+      "x": 135,
+      "y": 0,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "couch",
+      "x": 152,
+      "y": 0,
+      "w": 32,
+      "h": 16
+    },
+    {
+      "name": "bed_single",
+      "x": 0,
+      "y": 17,
+      "w": 16,
+      "h": 32
+    },
+    {
+      "name": "bed_double",
+      "x": 17,
+      "y": 17,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "name": "table",
+      "x": 50,
+      "y": 17,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "chair",
+      "x": 67,
+      "y": 17,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "toilet",
+      "x": 84,
+      "y": 17,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "sink",
+      "x": 101,
+      "y": 17,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "bathtub",
+      "x": 118,
+      "y": 17,
+      "w": 32,
+      "h": 16
+    },
+    {
+      "name": "shower",
+      "x": 151,
+      "y": 17,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "counter",
+      "x": 0,
+      "y": 50,
+      "w": 32,
+      "h": 16
+    },
+    {
+      "name": "sink_counter",
+      "x": 33,
+      "y": 50,
+      "w": 32,
+      "h": 16
+    },
+    {
+      "name": "stove",
+      "x": 66,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "fridge",
+      "x": 83,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "tv",
+      "x": 100,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "name": "plant",
+      "x": 117,
+      "y": 50,
+      "w": 16,
+      "h": 16
+    }
+  ],
+  "mask_bits": {
+    "N": 1,
+    "E": 2,
+    "S": 4,
+    "W": 8,
+    "NE": 16,
+    "SE": 32,
+    "SW": 64,
+    "NW": 128
+  },
+  "palette": {
+    "void": "#0D0221",
+    "violet": "#2B0F54",
+    "magenta": "#FF2A6D",
+    "cyan": "#05D9E8",
+    "yellow": "#F9F002",
+    "blood": "#B3001B",
+    "wall_rim": "#6A3BB5",
+    "wall_rim_d": "#45257F",
+    "kit_l": "#CFC6DC",
+    "kit_l_s": "#B3A8C6",
+    "kit_d": "#3A2266",
+    "kit_d_s": "#2E1A52",
+    "bath_l": "#A9C2CC",
+    "bath_l_s": "#8AA6B2",
+    "bath_grout": "#3C4A66",
+    "wood": "#6B4A55",
+    "wood_l": "#7E5A62",
+    "wood_d": "#523743",
+    "wood_gap": "#2A1622",
+    "carp": "#7A3A62",
+    "carp_d": "#5E2A4E",
+    "carp_l": "#944A74",
+    "carp_o": "#9C5244",
+    "furn_wood": "#5A3A44",
+    "furn_wood_l": "#75505A",
+    "furn_wood_d": "#3E2630",
+    "door_wood": "#7A4E4A",
+    "door_wood_l": "#94625A",
+    "door_wood_d": "#55332F",
+    "metal": "#8C86A3",
+    "metal_l": "#B4AEC6",
+    "metal_d": "#5E5878",
+    "couch": "#5B3A86",
+    "couch_l": "#74509F",
+    "couch_d": "#3F2662",
+    "porc": "#D6D2E2",
+    "porc_s": "#A8A3BE",
+    "water": "#1E7F9C",
+    "water_l": "#3FB3C8",
+    "screen": "#1A1240",
+    "glow": "#7DF3FA",
+    "glow_d": "#0B6E80",
+    "brass": "#C9A24A",
+    "inside": "#120626",
+    "sheet": "#D8D2E4",
+    "sheet_s": "#A9A2C0",
+    "blanket": "#8E3A5E",
+    "blanket_l": "#A84C70",
+    "blanket_d": "#652845",
+    "blanket2": "#3E5C86",
+    "blanket2_l": "#52749E",
+    "blanket2_d": "#2C4266",
+    "stove": "#2A2636",
+    "stove_l": "#454056",
+    "burner": "#15111F",
+    "leaf": "#3E7A4E",
+    "leaf_l": "#5C9E62",
+    "leaf_d": "#28543A",
+    "pot": "#8A4E3C",
+    "pot_l": "#A8644C"
+  }
+}

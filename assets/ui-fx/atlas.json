@@ -1,0 +1,1099 @@
+{
+  "fx": {
+    "file": "fx.png",
+    "size": [
+      128,
+      120
+    ],
+    "frames": {
+      "blood_small_0": {
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_small_1": {
+        "index": 1,
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_spray_small": {
+        "index": 2,
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          4,
+          8
+        ],
+        "facing": "right",
+        "layer": "floor"
+      },
+      "blood_trail_drops": {
+        "index": 3,
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_trail_footprints": {
+        "index": 4,
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_trail_smear": {
+        "index": 5,
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_trail_drips_diagonal": {
+        "index": 6,
+        "x": 96,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "gib_0": {
+        "index": 7,
+        "x": 112,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "gib_1": {
+        "index": 8,
+        "x": 0,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "gib_2": {
+        "index": 9,
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "gib_bone": {
+        "index": 10,
+        "x": 32,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "gib_small": {
+        "index": 11,
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "muzzle_0": {
+        "index": 12,
+        "x": 64,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          2,
+          7
+        ],
+        "facing": "right",
+        "duration_ms": 35
+      },
+      "muzzle_1": {
+        "index": 13,
+        "x": 80,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          2,
+          7
+        ],
+        "facing": "right",
+        "duration_ms": 45
+      },
+      "muzzle_2": {
+        "index": 14,
+        "x": 96,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          2,
+          7
+        ],
+        "facing": "right",
+        "duration_ms": 55
+      },
+      "bullet_tracer": {
+        "index": 15,
+        "x": 112,
+        "y": 16,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          13,
+          7
+        ],
+        "facing": "right"
+      },
+      "shell_casing": {
+        "index": 16,
+        "x": 0,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "shell_casing_side": {
+        "index": 17,
+        "x": 16,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      },
+      "hit_spark_0": {
+        "index": 18,
+        "x": 32,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          7,
+          7
+        ],
+        "duration_ms": 45
+      },
+      "hit_spark_1": {
+        "index": 19,
+        "x": 48,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          7,
+          7
+        ],
+        "duration_ms": 65
+      },
+      "door_dust_0": {
+        "index": 20,
+        "x": 64,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "duration_ms": 50
+      },
+      "door_dust_1": {
+        "index": 21,
+        "x": 80,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "duration_ms": 80
+      },
+      "door_dust_2": {
+        "index": 22,
+        "x": 96,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "duration_ms": 110
+      },
+      "door_splinters_floor": {
+        "index": 23,
+        "x": 112,
+        "y": 32,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_drag_straight": {
+        "index": 24,
+        "x": 0,
+        "y": 48,
+        "w": 32,
+        "h": 16,
+        "anchor": [
+          16,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_drag_curved": {
+        "index": 25,
+        "x": 32,
+        "y": 48,
+        "w": 32,
+        "h": 16,
+        "anchor": [
+          16,
+          8
+        ],
+        "layer": "floor"
+      },
+      "blood_medium_0": {
+        "index": 26,
+        "x": 0,
+        "y": 64,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          12
+        ],
+        "layer": "floor"
+      },
+      "blood_medium_1": {
+        "index": 27,
+        "x": 24,
+        "y": 64,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          12
+        ],
+        "layer": "floor"
+      },
+      "blood_spray_large": {
+        "index": 28,
+        "x": 0,
+        "y": 88,
+        "w": 32,
+        "h": 32,
+        "anchor": [
+          9,
+          16
+        ],
+        "facing": "right",
+        "layer": "floor"
+      },
+      "blood_large_0": {
+        "index": 29,
+        "x": 32,
+        "y": 88,
+        "w": 32,
+        "h": 32,
+        "anchor": [
+          16,
+          16
+        ],
+        "layer": "floor"
+      },
+      "blood_large_1": {
+        "index": 30,
+        "x": 64,
+        "y": 88,
+        "w": 32,
+        "h": 32,
+        "anchor": [
+          16,
+          16
+        ],
+        "layer": "floor"
+      },
+      "blood_spray_wall": {
+        "index": 31,
+        "x": 96,
+        "y": 88,
+        "w": 32,
+        "h": 32,
+        "anchor": [
+          16,
+          8
+        ],
+        "layer": "wall"
+      }
+    }
+  },
+  "corpses": {
+    "file": "corpses.png",
+    "size": [
+      72,
+      72
+    ],
+    "frames": {
+      "rusher_headshot": {
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ]
+      },
+      "rusher_facedown": {
+        "index": 1,
+        "x": 24,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ]
+      },
+      "rusher_slumped": {
+        "index": 2,
+        "x": 48,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "wall_side": "north"
+      },
+      "gunner_headshot": {
+        "index": 3,
+        "x": 0,
+        "y": 24,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ]
+      },
+      "gunner_facedown": {
+        "index": 4,
+        "x": 24,
+        "y": 24,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ]
+      },
+      "gunner_slumped": {
+        "index": 5,
+        "x": 48,
+        "y": 24,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "wall_side": "north"
+      },
+      "brute_headshot": {
+        "index": 6,
+        "x": 0,
+        "y": 48,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ]
+      },
+      "brute_facedown": {
+        "index": 7,
+        "x": 24,
+        "y": 48,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ]
+      },
+      "brute_slumped": {
+        "index": 8,
+        "x": 48,
+        "y": 48,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "wall_side": "north"
+      }
+    }
+  },
+  "corpse_blood": {
+    "file": "corpse_blood.png",
+    "size": [
+      72,
+      80
+    ],
+    "frames": {
+      "pool_small": {
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "layer": "floor"
+      },
+      "pool_medium": {
+        "index": 1,
+        "x": 24,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "layer": "floor"
+      },
+      "pool_head": {
+        "index": 2,
+        "x": 48,
+        "y": 0,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "layer": "floor"
+      },
+      "pool_slumped": {
+        "index": 3,
+        "x": 0,
+        "y": 24,
+        "w": 24,
+        "h": 24,
+        "anchor": [
+          12,
+          22
+        ],
+        "layer": "floor"
+      },
+      "pool_large": {
+        "index": 4,
+        "x": 0,
+        "y": 48,
+        "w": 32,
+        "h": 32,
+        "anchor": [
+          16,
+          26
+        ],
+        "layer": "floor"
+      }
+    }
+  },
+  "ui_hearts": {
+    "file": "ui_hearts.png",
+    "size": [
+      44,
+      20
+    ],
+    "frames": {
+      "heart_full": {
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 10,
+        "anchor": [
+          5,
+          5
+        ]
+      },
+      "heart_half": {
+        "index": 1,
+        "x": 11,
+        "y": 0,
+        "w": 11,
+        "h": 10,
+        "anchor": [
+          5,
+          5
+        ]
+      },
+      "heart_empty": {
+        "index": 2,
+        "x": 22,
+        "y": 0,
+        "w": 11,
+        "h": 10,
+        "anchor": [
+          5,
+          5
+        ]
+      },
+      "heart_hit_flash": {
+        "index": 3,
+        "x": 33,
+        "y": 0,
+        "w": 11,
+        "h": 10,
+        "anchor": [
+          5,
+          5
+        ],
+        "duration_ms": 80
+      },
+      "heart_hit_crack": {
+        "index": 4,
+        "x": 0,
+        "y": 10,
+        "w": 11,
+        "h": 10,
+        "anchor": [
+          5,
+          5
+        ],
+        "duration_ms": 80
+      }
+    }
+  },
+  "ui_font": {
+    "file": "ui_font.png",
+    "size": [
+      140,
+      80
+    ],
+    "frames": {
+      "ammo_0": {
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_1": {
+        "index": 1,
+        "x": 3,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_2": {
+        "index": 2,
+        "x": 6,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_3": {
+        "index": 3,
+        "x": 9,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_4": {
+        "index": 4,
+        "x": 12,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_5": {
+        "index": 5,
+        "x": 15,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_6": {
+        "index": 6,
+        "x": 18,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_7": {
+        "index": 7,
+        "x": 21,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_8": {
+        "index": 8,
+        "x": 24,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_9": {
+        "index": 9,
+        "x": 27,
+        "y": 0,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_slash": {
+        "index": 10,
+        "x": 0,
+        "y": 5,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_minus": {
+        "index": 11,
+        "x": 3,
+        "y": 5,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_colon": {
+        "index": 12,
+        "x": 6,
+        "y": 5,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_exclaim": {
+        "index": 13,
+        "x": 9,
+        "y": 5,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_multiply": {
+        "index": 14,
+        "x": 12,
+        "y": 5,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "ammo_plus": {
+        "index": 15,
+        "x": 15,
+        "y": 5,
+        "w": 3,
+        "h": 5,
+        "advance": 4
+      },
+      "combo_0": {
+        "index": 16,
+        "x": 0,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_1": {
+        "index": 17,
+        "x": 14,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_2": {
+        "index": 18,
+        "x": 28,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_3": {
+        "index": 19,
+        "x": 42,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_4": {
+        "index": 20,
+        "x": 56,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_5": {
+        "index": 21,
+        "x": 70,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_6": {
+        "index": 22,
+        "x": 84,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_7": {
+        "index": 23,
+        "x": 98,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_8": {
+        "index": 24,
+        "x": 112,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_9": {
+        "index": 25,
+        "x": 126,
+        "y": 10,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_0": {
+        "index": 26,
+        "x": 0,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_1": {
+        "index": 27,
+        "x": 14,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_2": {
+        "index": 28,
+        "x": 28,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_3": {
+        "index": 29,
+        "x": 42,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_4": {
+        "index": 30,
+        "x": 56,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_5": {
+        "index": 31,
+        "x": 70,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_6": {
+        "index": 32,
+        "x": 84,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_7": {
+        "index": 33,
+        "x": 98,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_8": {
+        "index": 34,
+        "x": 112,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "score_9": {
+        "index": 35,
+        "x": 126,
+        "y": 28,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_multiply": {
+        "index": 36,
+        "x": 0,
+        "y": 46,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_plus": {
+        "index": 37,
+        "x": 14,
+        "y": 46,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "combo_exclaim": {
+        "index": 38,
+        "x": 28,
+        "y": 46,
+        "w": 14,
+        "h": 18,
+        "advance": 14
+      },
+      "crosshair_0": {
+        "index": 39,
+        "x": 0,
+        "y": 64,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          7,
+          7
+        ],
+        "duration_ms": 300
+      },
+      "crosshair_1": {
+        "index": 40,
+        "x": 16,
+        "y": 64,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          7,
+          7
+        ],
+        "duration_ms": 300
+      },
+      "alert": {
+        "index": 41,
+        "x": 32,
+        "y": 64,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          5,
+          14
+        ]
+      },
+      "ammo_icon": {
+        "index": 42,
+        "x": 48,
+        "y": 64,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "weapons": {
+    "file": "weapons.png",
+    "size": [
+      96,
+      16
+    ],
+    "frames": {
+      "held_pistol": {
+        "index": 0,
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          4,
+          9
+        ],
+        "muzzle": [
+          12,
+          6
+        ],
+        "facing": "right"
+      },
+      "held_pipe": {
+        "index": 1,
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          2,
+          7
+        ],
+        "muzzle": [
+          13,
+          7
+        ],
+        "facing": "right"
+      },
+      "held_shotgun": {
+        "index": 2,
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          5,
+          7
+        ],
+        "muzzle": [
+          14,
+          6
+        ],
+        "facing": "right"
+      },
+      "drop_pistol": {
+        "index": 3,
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          12
+        ],
+        "facing": "right"
+      },
+      "drop_pipe": {
+        "index": 4,
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          12
+        ],
+        "facing": "right"
+      },
+      "drop_shotgun": {
+        "index": 5,
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16,
+        "anchor": [
+          8,
+          12
+        ],
+        "facing": "right"
+      }
+    }
+  }
+}
